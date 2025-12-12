@@ -1,0 +1,5 @@
+{
+  "name": "CMage Local",
+  "description": "A professional frontend for local Diffusers image generation using the CMage workflow.",
+  "requestFramePermissions": []
+}
